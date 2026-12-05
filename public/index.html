@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Profile Card Generator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      padding: 40px;
+    }
+    .form-box {
+      max-width: 450px;
+      margin: auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 12px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #cccccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background-color: #2d1fb3;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #22168a;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>Create Profile Card</h2>
+    <form action="/create-profile" method="POST">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+
+      <label for="bio">Bio</label>
+      <textarea id="bio" name="bio" rows="3" placeholder="Write a short bio..." required></textarea>
+
+      <label for="skills">Skills (comma-separated)</label>
+      <input type="text" id="skills" name="skills" placeholder="Node.js, HTML, SQL" required />
+
+      <label for="socialLink">Social Link</label>
+      <input type="url" id="socialLink" name="socialLink" placeholder="https://github.com/yourusername" required />
+
+      <button type="submit">Generate Card</button>
+    </form>
+  </div>
+</body>
+</html>
